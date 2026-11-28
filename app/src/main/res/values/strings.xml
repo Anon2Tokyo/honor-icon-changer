@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">图标替换</string>
+    <string name="widget_name">无水印图标 (1×1)</string>
+    <string name="configure_title">配置桌面图标</string>
+    <string name="widget_description">1×1 透明无角标自定义应用图标</string>
+</resources>
